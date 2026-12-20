@@ -1,16 +1,57 @@
-# React + Vite
+# MediaQuery
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React media discovery application for searching images, videos, and GIFs. The project demonstrates API integration and centralized state management, with a separate collection view for saved media.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Search for media from the home page.
+- Browse search results through a results grid.
+- Use category tabs to navigate media result types.
+- Open a dedicated collection page for saved media.
+- Manage application state with Redux Toolkit and React Redux.
+- Navigate between pages with React Router.
+- Display toast notifications with React Toastify.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- Tailwind CSS
+- Redux Toolkit
+- React Redux
+- Axios
+- React Router
+- React Toastify
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+```bash
+git clone https://github.com/mdk4if/MediaQuery-React.git
+cd MediaQuery-React
+npm install
+npm run dev
+```
+
+Open the local URL printed by Vite (normally `http://localhost:5173`).
+
+## Environment Configuration
+
+The repository contains an `.env` file. Review the API-related configuration expected by the source before running the application. Do not commit private API credentials; place secrets in a local environment file and keep that file out of version control.
+
+## Production Build
+
+```bash
+npm run build
+npm run preview
+```
+
+## Repository
+
+[github.com/mdk4if/MediaQuery-React](https://github.com/mdk4if/MediaQuery-React)
